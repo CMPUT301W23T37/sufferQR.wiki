@@ -1,4 +1,7 @@
 ## **CMPUT 301 Winter 2023 Group 37 Wiki Page**
+##### [Team Members](https://github.com/CMPUT301W23T37/sufferQR/wiki#team-members)
+##### [Project Part 2](https://github.com/CMPUT301W23T37/sufferQR/wiki/Home/_edit#project-part-2)
+##### [Meeting Record](https://github.com/CMPUT301W23T37/sufferQR/wiki/Home/_edit#meeting-record)
 
 ## **Team Members:**
 

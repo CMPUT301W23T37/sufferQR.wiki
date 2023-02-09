@@ -1,5 +1,5 @@
 * [Player](#player)
-* [Game QR Codes](#Game QR Codes)
+* [Game QR Codes](#Code)
 * [Searching](#Searching)
 * [Location](#Location)
 * [Scoring](#Scoring)
@@ -28,7 +28,7 @@
 
 
 
-<a name="Game QR Codes"></a>
+<a name="Code"></a>
 ## **Game QR Codes:**
 | Type | Description |
 |------|-------------|

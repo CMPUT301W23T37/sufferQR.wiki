@@ -1,3 +1,7 @@
+<a name="player"></a>
+
+
+
 ## **Player**
 | Type | Detail |
 |------|-------------|

@@ -1,6 +1,7 @@
 * [Player](#player)
 * [Game QR Codes](#Code)
 * [Searching](#Searching)
+* [Player profile](#profile)
 * [Location](#Location)
 * [Scoring](#Scoring)
 * [Privacy](#Privacy)
@@ -45,7 +46,7 @@
 | User Story ID | US 02.06.01 |
 | Description | As a player, I want to see a visual representation of a QR code relatively
 
-<a name="player profile"></a>
+<a name="profile"></a>
 ## **Player profile:**
 | Type | Description |
 |------|-------------|

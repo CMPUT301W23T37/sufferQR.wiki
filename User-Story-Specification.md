@@ -43,3 +43,13 @@
 | Description | As a player, I want a profile with a unique username and my contact information. |
 | User Story ID | US 04.02.01 |
 | Description | As a player, I do not want to log into my application using a username and password as my device can identify me. |
+
+## **Location:**
+| Type | Description |
+|------|-------------|
+| User Story ID | US 05.01.01 |
+| Description | As a player, I want to search for other players by username. |
+| User Story ID | US 05.02.01 |
+| Description | As a player, I want to search for nearby QR codes by using geolocation. |
+
+## **Scoring:**

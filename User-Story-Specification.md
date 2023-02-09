@@ -13,17 +13,17 @@
 |------|-------------|
 | User Story ID | [US 01.01.01](https://github.com/CMPUT301W23T37/sufferQR/issues/23) |
 | Description | As a player, I want to add new QR codes to my account. |
-| User Story ID | US 01.02.01 |
+| User Story ID | [US 01.02.01](https://github.com/CMPUT301W23T37/sufferQR/issues/45) |
 | Description | As a player, I want to see what QR codes I have added to my account. |
-| User Story ID | US 01.03.01 |
+| User Story ID |  [US 01.03.01](https://github.com/CMPUT301W23T37/sufferQR/issues/24) |
 | Description | As a player, I want to remove QR codes from my account. |
-| User Story ID | US 01.04.01 |
+| User Story ID | [US 01.04.01](https://github.com/CMPUT301W23T37/sufferQR/issues/25)  |
 | Description | As a player, I want to see my highest and lowest scoring QR codes. |
-| User Story ID | US 01.05.01 |
+| User Story ID | [US 01.05.01](https://github.com/CMPUT301W23T37/sufferQR/issues/26)|
 | Description | As a player, I want to see the sum of scores of QR codes that I have scanned. |
-| User Story ID | US 01.06.01 |
+| User Story ID | [US 01.06.01](https://github.com/CMPUT301W23T37/sufferQR/issues/27)  |
 | Description | As a player, I want to see the total number of QR codes that I have scanned. |
-| User Story ID | US 01.07.01 |
+| User Story ID |[US 01.07.01](https://github.com/CMPUT301W23T37/sufferQR/issues/28.01)|
 | Description | As a player, I want to see other player’s profiles. |
 
 

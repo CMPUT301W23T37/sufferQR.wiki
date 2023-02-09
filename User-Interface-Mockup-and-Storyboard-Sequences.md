@@ -1,1 +1,4 @@
-write here!
+|![](https://github.com/CMPUT301W23T37/sufferQR/blob/part2_ui_marco/doc/part2UI/Login_in_interface.png)|![](https://github.com/CMPUT301W23T37/sufferQR/blob/part2_ui_marco/doc/part2UI/Register_Page.png)| ![](https://github.com/CMPUT301W23T37/sufferQR/blob/part2_ui_marco/doc/part2UI/Main_Page.png) | ![](https://github.com/CMPUT301W23T37/sufferQR/blob/part2_ui_marco/doc/part2UI/Menu_Page.png) |
+| -------------------------------- | -------------------------- | ----------------------- | ------------------------ |
+| ##exmaple tittle | ##exmaple tittle | ##exmaple tittle | ##exmaple tittle |
+| example text | example text | example text | example text |

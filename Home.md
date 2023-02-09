@@ -3,7 +3,7 @@
 Team Members:
 
 | Name          | CCID    | Github                                                                   |
-| :-----------: | :------ | :----------------------------------------------------------------------- |
+| :------------ | :------ | :----------------------------------------------------------------------- |
 |Chen Yang      |cyang13  | [Gilbertcy](https://github.com/orgs/CMPUT301W23T37/people/Gilbertcy)     |   
 |Hanjun Wu      |hanjun   | [meishahuide](https://github.com/orgs/CMPUT301W23T37/people/meishahuide) |
 |Nuuradin Korane|nuuradin | [NKprogram](https://github.com/orgs/CMPUT301W23T37/people/NKprogram)     |

@@ -53,3 +53,9 @@
 | Description | As a player, I want to search for nearby QR codes by using geolocation. |
 
 ## **Scoring:**
+| Type | Description |
+|------|-------------|
+| User Story ID | US 07.01.01 |
+| Description | As a player, I want to see game-wide high scores of all players. |
+| User Story ID | US 07.02.01 |
+| Description | As a player, I want an estimate of my ranking for the highest scoring unique QR code. |

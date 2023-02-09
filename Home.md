@@ -16,6 +16,7 @@ Team Members:
 * #### [User Story Specification](https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Story-Specification)
 * #### [Object-Oriented Analysis](https://github.com/CMPUT301W23T37/sufferQR/wiki/Object-Oriented-Analysis-(CRC-cards))
 * #### [User Interface Mockups](https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Interface-Mockup)
+* #### [User Story Board] (https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Story_Board)
 * #### [Work Distribution](https://github.com/CMPUT301W23T37/sufferQR/wiki/Work-Distribution)
 
 

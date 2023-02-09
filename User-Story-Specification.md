@@ -67,3 +67,17 @@
 | Description | As a player, I want to see game-wide high scores of all players. |
 | User Story ID | US 07.02.01 |
 | Description | As a player, I want an estimate of my ranking for the highest scoring unique QR code. |
+
+## **Privacy:**
+| Type | Description |
+|------|-------------|
+| User Story ID | US 08.01.01 |
+| Description | As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport. |
+| User Story ID | US 08.02.01 |
+| Description | As a player, I want to be able to decline recording geolocation for privacy reasons. |
+
+## **Owner:*
+| Type | Description |
+|------|-------------|
+| User Story ID | US 09.01.01 |
+| Description | As an owner, I don’t want to store big images online. |

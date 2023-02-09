@@ -1,4 +1,5 @@
 * [Player](#player)
+* [Game QR Codes](#Game QR Codes)
 * [Searching](#Searching)
 * [Location](#Location)
 * [Scoring](#Scoring)

@@ -47,10 +47,9 @@
 ## **Location:**
 | Type | Description |
 |------|-------------|
-| User Story ID | US 05.01.01 |
-| Description | As a player, I want to search for other players by username. |
-| User Story ID | US 05.02.01 |
-| Description | As a player, I want to search for nearby QR codes by using geolocation. |
+| User Story ID | US 06.01.01 |
+| Description | As a player, I want to see a map of geo-locations of nearby QR codes.
+
 
 ## **Scoring:**
 | Type | Description |

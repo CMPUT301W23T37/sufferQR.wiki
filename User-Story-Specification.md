@@ -1,9 +1,9 @@
-[Player](#player)
-[Searching](#Searching)
-[Location](#Location)
-[Scoring](#Scoring)
-[Privacy](#Privacy)
-[Owner](#Owner)
+* [Player](#player)
+* [Searching](#Searching)
+* [Location](#Location)
+* [Scoring](#Scoring)
+* [Privacy](#Privacy)
+* [Owner](#Owner)
 
 <a name="player"></a>
 ## **Player**

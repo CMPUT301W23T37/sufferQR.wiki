@@ -16,6 +16,10 @@
 | User Story ID | US 01.07.01 |
 | Description | As a player, I want to see other player’s profiles. |
 
+
+
+
+
 ## **Game QR Codes:**
 | Type | Description |
 |------|-------------|

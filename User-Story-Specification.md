@@ -11,7 +11,7 @@
 ## **Player**
 | Type | Detail |
 |------|-------------|
-| User Story ID | US 01.01.01 |
+| User Story ID | [US 01.01.01](https://github.com/CMPUT301W23T37/sufferQR/issues/23) |
 | Description | As a player, I want to add new QR codes to my account. |
 | User Story ID | US 01.02.01 |
 | Description | As a player, I want to see what QR codes I have added to my account. |

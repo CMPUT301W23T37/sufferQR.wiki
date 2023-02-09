@@ -8,7 +8,7 @@ Team Members:
 |Hanjun Wu      |hanjun   | [meishahuide](https://github.com/orgs/CMPUT301W23T37/people/meishahuide) |
 |Nuuradin Korane|nuuradin | [NKprogram](https://github.com/orgs/CMPUT301W23T37/people/NKprogram)     |
 |Yolanda Chu    |rchu3    | [Yoochu](https://github.com/orgs/CMPUT301W23T37/people/Yoochu)           |
-|Zhiyu Li       |zhiyu9   | [Nofacefreak](https://github.com/orgs/CMPUT301W23T37/people/Nofacefreak) |
+|Titus Li       |zhiyu9   | [Nofacefreak](https://github.com/orgs/CMPUT301W23T37/people/Nofacefreak) |
 |Marco Mai      |zmai1    | [markmak233](https://github.com/orgs/CMPUT301W23T37/people/markmak233)   | 
 
 

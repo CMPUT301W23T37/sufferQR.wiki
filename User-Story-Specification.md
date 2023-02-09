@@ -15,3 +15,20 @@
 | Description | As a player, I want to see the total number of QR codes that I have scanned. |
 | User Story ID | US 01.07.01 |
 | Description | As a player, I want to see other player’s profiles. |
+
+## **Game QR Codes:**
+| Type | Description |
+|------|-------------|
+| User Story ID | US 02.01.01 |
+| Description | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object. |
+| User Story ID | US 02.02.01 |
+| Description | As a player, I want to be able to comment on QR codes. |
+| User Story ID | US 02.03.01 |
+| Description | As a player, I want to be able to browse QR codes that other players have scanned. |
+| User Story ID | US 02.04.01 |
+| Description | As a player, I want to see that other players have scanned the same QR code. |
+| User Story ID | US 02.05.01 |
+| Description | As a player, I want QR codes to have a unique human readable name. |
+| User Story ID | US 02.06.01 |
+| Description | As a player, I want to see a visual representation of a QR code relatively
+

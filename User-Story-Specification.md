@@ -76,7 +76,7 @@
 | User Story ID | US 08.02.01 |
 | Description | As a player, I want to be able to decline recording geolocation for privacy reasons. |
 
-## **Owner:*
+## **Owner:**
 | Type | Description |
 |------|-------------|
 | User Story ID | US 09.01.01 |

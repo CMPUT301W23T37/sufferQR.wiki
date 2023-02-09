@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W23T37/sufferQR/blob/main/doc/part2UI/UI.png)![]
+![](https://github.com/CMPUT301W23T37/sufferQR/blob/main/doc/part2UI/UI.png)

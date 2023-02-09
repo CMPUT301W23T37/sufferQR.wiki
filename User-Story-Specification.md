@@ -94,5 +94,5 @@
 ## **Owner:**
 | Type | Description |
 |------|-------------|
-| User Story ID | US 09.01.01(https://github.com/CMPUT301W23T37/sufferQR/issues/46) |
+| User Story ID | US 09.01.01 |
 | Description | As an owner, I don’t want to store big images online. |

@@ -33,17 +33,17 @@
 ## **Game QR Codes:**
 | Type | Description |
 |------|-------------|
-| User Story ID | US 02.01.01 |
+| User Story ID | [US 02.01.01](https://github.com/CMPUT301W23T37/sufferQR/issues/29) |
 | Description | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object. |
-| User Story ID | US 02.02.01 |
+| User Story ID | [US 02.02.01](https://github.com/CMPUT301W23T37/sufferQR/issues/30)|
 | Description | As a player, I want to be able to comment on QR codes. |
-| User Story ID | US 02.03.01 |
+| User Story ID | [US 02.03.01](https://github.com/CMPUT301W23T37/sufferQR/issues/31) |
 | Description | As a player, I want to be able to browse QR codes that other players have scanned. |
-| User Story ID | US 02.04.01 |
+| User Story ID | [US 02.04.01](https://github.com/CMPUT301W23T37/sufferQR/issues/32) |
 | Description | As a player, I want to see that other players have scanned the same QR code. |
-| User Story ID | US 02.05.01 |
+| User Story ID | [US 02.05.01](https://github.com/CMPUT301W23T37/sufferQR/issues/33) |
 | Description | As a player, I want QR codes to have a unique human readable name. |
-| User Story ID | US 02.06.01 |
+| User Story ID | [US 02.06.01](https://github.com/CMPUT301W23T37/sufferQR/issues/34) |
 | Description | As a player, I want to see a visual representation of a QR code relatively
 
 <a name="profile"></a>

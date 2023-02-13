@@ -4,4 +4,4 @@
 * User Story Specification page
 
 ## **Yolanda Chu:**
-* Create User Interface and Story Board
+* Create User Interface Mockup and User Story Board

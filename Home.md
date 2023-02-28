@@ -23,4 +23,5 @@ Team Members:
 ---
 * #### [Meeting 2023-02-07](https://github.com/CMPUT301W23T37/sufferQR/wiki/meeting_2023_02_07)
 * #### [Meeting 2023-02-14](https://github.com/CMPUT301W23T37/sufferQR/wiki/meeting_2023_02_14)
+* #### [Meeting 2023-02-29](https://github.com/CMPUT301W23T37/sufferQR/wiki/meeting_2023_02_28)
 

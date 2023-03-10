@@ -18,6 +18,13 @@ Team Members:
 * #### [User Interface Mockups and User Story Board](https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Interface-Mockup-User-Story-Board)
 * #### [Work Distribution](https://github.com/CMPUT301W23T37/sufferQR/wiki/Work-Distribution)
 
+## **Project Part 3:**
+* #### [Addressing Feedback](https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Story-Specification-part-3)
+* #### [Object-Oriented Design](https://github.com/CMPUT301W23T37/sufferQR/wiki/crc-card-part-3)
+* #### [Product Backlog](https://github.com/orgs/CMPUT301W23T37/projects/1)
+* #### [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Interface-Mockup-User-Story-Board-part3)
+* #### [Sprint Planning and Reviews](https://github.com/CMPUT301W23T37/sufferQR/wiki/sprint-planning-review-part-3)
+
 
 ## **Meeting Record:**
 ---

@@ -25,7 +25,7 @@
 * Map shows QR within 1km of user location as markers
 
 2. Sprint Planning:
-* Working on unfinished US(maybe searching other players)
+* Working on unfinished USs(maybe searching other players)
 
 
 

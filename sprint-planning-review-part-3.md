@@ -8,8 +8,16 @@
 * Regional system/leaderboard
 * Logo, loading screen, etc... for user experience
 
-## **Write your name here:**
+## **Yolanda Chu (Yoochu)**
+1. Work Review:
+* DashBoard user interface, functionalities and tests
+* User Interface Mockups and Storyboard revision
 
+2. Sprint Planning:
+* Work on unfinished user stories such as those about commenting on QR codes
+* Refine user interfaces
+* Revise User Interface Mockups and Storyboard
+* Test on corresponding functionalities
 
 ## **Write your name here:**
 

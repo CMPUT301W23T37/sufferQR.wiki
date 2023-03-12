@@ -19,7 +19,16 @@
 * Revise User Interface Mockups and Storyboard
 * Test on corresponding functionalities
 
-## **Write your name here:**
+## **Chen Yang (Gilbertcy):**
+1. Work Review:
+* Google map test(marker,current location)
+* Map shows QR within 1km of user location as markers
+
+2. Sprint Planning:
+* Working on unfinished US(maybe searching other players)
+
+
+
 
 
 ## **Write your name here:**

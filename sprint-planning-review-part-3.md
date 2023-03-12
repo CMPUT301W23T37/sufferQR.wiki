@@ -43,8 +43,35 @@
 
 
 
-## **Write your name here:**
+## **Marco Mai(markmak233)**
 
+Those are the at start plan to finish user story
+
+  - [#23](https://github.com/CMPUT301W23T37/sufferQR/issues/23) As a player, I want to add new QR codes to my account.(finish at week1&2)
+  - [#45](https://github.com/CMPUT301W23T37/sufferQR/issues/45) As a player, I want to see what QR codes I have added to my account. (finsh at week3)
+  - [#29](https://github.com/CMPUT301W23T37/sufferQR/issues/29) As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.(finsh at week3)
+  - [#33](https://github.com/CMPUT301W23T37/sufferQR/issues/33) As a player, I want QR codes to have a unique human readable name. (finish at week1&2)
+  - [#42](https://github.com/CMPUT301W23T37/sufferQR/issues/42) As a player, I want to see a visual representation of a QR code relatively unique to that QR code.(finish at week4)
+
+Feb 14-28 (include reading week)(week 1&2)
+  - finshed User Story:
+    - [#23](https://github.com/CMPUT301W23T37/sufferQR/issues/23)
+    - [#33](https://github.com/CMPUT301W23T37/sufferQR/issues/33)
+
+
+Feb 28 - Mar 7 (week 3)
+
+- finished User Story
+  - [#45](https://github.com/CMPUT301W23T37/sufferQR/issues/45)
+  - [#29](https://github.com/CMPUT301W23T37/sufferQR/issues/29)
+- Additionary finshed:
+  - [#24 ](https://github.com/CMPUT301W23T37/sufferQR/issues/24)As a player, I want to remove QR codes from my account.
+  - [#46 ](https://github.com/CMPUT301W23T37/sufferQR/issues/46)As an owner, I want to avoid storing large images online.
+
+Mar 7- 13 (week 4)
+
+- finshed User Story
+  - [#42](https://github.com/CMPUT301W23T37/sufferQR/issues/42)
 
 ## **Write your name here:**
 

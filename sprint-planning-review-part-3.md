@@ -132,7 +132,7 @@ Mar 7- 13 (week 4)
 >> * Created a template for the visual representation of the QRcode
 >> * Finished the hashing process for the QRcode
 > * Feb 29 - Mar 13
->> * Finish the functionalities for the score counter and visual representation of the QRcode
+>> * Finished the functionalities for the score counter and visual representation of the QRcode
 >> * Fixed bugs affiliated with visual representation of the QRcode
 >> * Helped design the crc cards for the object-oriented design
->> * Tested the visual representation and score counter
+>> * Created tests for and Tested the visual representation and score counter

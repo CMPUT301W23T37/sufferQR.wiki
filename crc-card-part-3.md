@@ -1,3 +1,3 @@
 [CRC card](https://github.com/CMPUT301W23T37/sufferQR/blob/main/doc/part3/crcp3.md)
 
-[UML diagram](https://github.com/CMPUT301W23T37/sufferQR/wiki/uml-part3)
+[UML diagram](https://github.com/CMPUT301W23T37/sufferQR/blob/main/doc/part3/Part3.png)

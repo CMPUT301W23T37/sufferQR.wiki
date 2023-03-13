@@ -1,5 +1,5 @@
 1.Spirit Planning
-    -Feb 14-28:
+    *Feb 14-28:
          -starting planning on the unique visual representation of the QRcode
          -started to learn how to convert a QRcode into a hexidecimal value
     -Mar 1-13:

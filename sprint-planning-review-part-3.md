@@ -95,7 +95,26 @@ Mar 7- 13 (week 4)
 - finshed User Story
   - [#42](https://github.com/CMPUT301W23T37/sufferQR/issues/42)
 
-## **Write your name here:**
+## **Hanjun Wu(meishahuide):**
+1. Sprint Planning
+> * Feb 14 - 28:
+>> * Explore how to get current location.
+>> * Find QR Codes within 1km.
+>> * Download useful things from firebase.
+>> * Display useful QR Codes on a list.
+> * Feb 29 - Mar 13:
+>> * Add a fragment to display more details of those useful QR Codes.
+>> * Finish nearbyQrCodeList activity
+>> * bug fixing
+>> * Test and Javadoc
 
+2. Work Review:
+> * Feb 14 - 28:
+>> * Display useful QR Codes list.
+> * Feb 29 - Mar 13
+>> * Finish nearbyQrCodeList activity 
+>> * Refine UI
+>> * Fixing bugs with database query
+>> * Test and Javadoc
 
 ## **Write your name here:**

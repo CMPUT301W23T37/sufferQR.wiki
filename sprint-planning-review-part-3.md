@@ -117,4 +117,24 @@ Mar 7- 13 (week 4)
 >> * Fixing bugs with database query
 >> * Test and Javadoc
 
-## **Write your name here:**
+
+## **Nuuradin Korane (NKprogram):**
+1. Sprint Planning
+> * Feb 14 - 28:
+>> * Started planning on the unique visual representation of the QRcode
+>> * Started to plan how to convert a QRcode to its representitive hash value
+> * Feb 29 - Mar 13:
+>> * Revisised on what method to use to calculate the score for the user
+>> * Continued to plan on the implementation of the vsiual representation of the QRcode
+>> * Helped design the crc cards for the object-oriented design
+>> * Tested the visual representation and score counter
+
+2. Work Review:
+> * Feb 14 - 28:
+>> * Created a template for the visual representation of the QRcode
+>> * Finished the hashing process for the QRcode
+> * Feb 29 - Mar 13
+>> * Finish the functionalities for the score counter and visual representation of the QRcode
+>> * Fixed bugs affiliated with visual representation of the QRcode
+>> * Helped design the crc cards for the object-oriented design
+>> * Tested the visual representation and score counter

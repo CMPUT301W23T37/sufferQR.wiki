@@ -24,22 +24,22 @@
 ## **Yolanda Chu (Yoochu)**
 1. Sprint Planning:
 > * Feb 14 - 28:
->>   ** Work on dashboard UI and functionalities and UI
+>> * Work on dashboard UI and functionalities and UI
 > * Feb 29 - Mar 13:
->>   ** Continue work on functionalities
->>   ** Refine UI
->>   ** Revise User Interface Mockups and Storyboard
->>   ** Test on dashboard functionalities
+>> * Continue work on functionalities
+>> * Refine UI
+>> * Revise User Interface Mockups and Storyboard
+>> * Test on dashboard functionalities
 
 2. Work Review:
 > * Feb 14 - 28:
->>   ** Finished initial UI of dashboard
->>   ** Finished part of the functionalities of dashboard
+>> * Finished initial UI of dashboard
+>> * Finished part of the functionalities of dashboard
 > * Feb 29 - Mar 13:
->>   ** Refined UI of dashboard
->>   ** Finished all functionalities 
->>   ** Revise User Interface Mockups and Storyboard
->>   ** Finished tests on dashboard functionalities
+>> * Refined UI of dashboard
+>> * Finished all functionalities 
+>> * Revise User Interface Mockups and Storyboard
+>> * Finished tests on dashboard functionalities
 
 
 

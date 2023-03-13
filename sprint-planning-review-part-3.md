@@ -32,12 +32,21 @@
 * Test on corresponding functionalities
 
 ## **Chen Yang (Gilbertcy):**
-1. Work Review:
-* Google map test(marker,current location)
-* Map shows QR within 1km of user location as markers
+1. Sprint Planning
+> * Feb 14 - 28:
+>> * Exploring how to use Google map API and markers
+>> * Understanding how to get user location and calculation of points within 1km.
+> * Feb 29 - Mar 13:
+>> * Finish Map activity
+>> * bug fixing
 
-2. Sprint Planning:
-* Working on unfinished USs(maybe searching other players)
+2. Work Review:
+> * Feb 14 - 28:
+>> * A basic map is done
+> * Feb 29 - Mar 13
+>> * Map with nearby QR codes that represent as markers done
+>> * Changing some UI such as implement drawer and a list button
+>> * Fixing bugs with database query
 
 
 

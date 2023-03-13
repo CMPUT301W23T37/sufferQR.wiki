@@ -20,16 +20,29 @@
 
 
 
-## **Yolanda Chu (Yoochu)**
-1. Work Review:
-* Dashboard user interface, functionalities and tests
-* User Interface Mockups and Storyboard revision
 
-2. Sprint Planning:
-* Work on unfinished user stories such as those about commenting on QR codes
-* Refine user interfaces
-* Revise User Interface Mockups and Storyboard
-* Test on corresponding functionalities
+## **Yolanda Chu (Yoochu)**
+1. Sprint Planning:
+* Feb 14 - 28:
+     * Work on dashboard UI and functionalities and UI
+* Feb 29 - Mar 13:
+     * Continue work on functionalities
+     * Refine UI
+     * Revise User Interface Mockups and Storyboard
+     * Test on dashboard functionalities
+
+2. Work Review:
+* Feb 14 - 28:
+     * Finished initial UI of dashboard
+     * Finished part of the functionalities of dashboard
+* Feb 29 - Mar 13:
+     * Refined UI of dashboard
+     * Finished all functionalities 
+     * Revise User Interface Mockups and Storyboard
+     * Finished tests on dashboard functionalities
+
+
+
 
 ## **Chen Yang (Gilbertcy):**
 1. Sprint Planning

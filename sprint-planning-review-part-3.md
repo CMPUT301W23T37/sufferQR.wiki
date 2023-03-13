@@ -125,9 +125,7 @@ Mar 7- 13 (week 4)
 >> * Started to plan how to convert a QRcode to its representitive hash value
 > * Feb 29 - Mar 13:
 >> * Revisised on what method to use to calculate the score for the user
->> * Continued to plan on the implementation of the vsiual representation of the QRcode
->> * Helped design the crc cards for the object-oriented design
->> * Tested the visual representation and score counter
+>> * Continued to plan on the implementation of the visual representation of the QRcode
 
 2. Work Review:
 > * Feb 14 - 28:

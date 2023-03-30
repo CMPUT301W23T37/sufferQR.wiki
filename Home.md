@@ -26,6 +26,13 @@ Team Members:
 * #### [Sprint Planning and Reviews](https://github.com/CMPUT301W23T37/sufferQR/wiki/sprint-planning-review-part-3)
 * #### [JavaDoc(Code Documentation)](https://github.com/CMPUT301W23T37/sufferQR/tree/main/doc/part3/javadoc)
 
+## **Project Part 4:**
+* #### [Addressing Feedback](https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Story-Specification-part-4)
+* #### [Object-Oriented Design](https://github.com/CMPUT301W23T37/sufferQR/wiki/crc-card-part-4)
+* #### [Product Backlog](https://github.com/orgs/CMPUT301W23T37/projects/1)
+* #### [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Interface-Mockup-User-Story-Board-part4)
+* #### [Sprint Planning and Reviews](https://github.com/CMPUT301W23T37/sufferQR/wiki/sprint-planning-review-part-4)
+* #### [JavaDoc(Code Documentation)](https://github.com/CMPUT301W23T37/sufferQR/tree/main/doc/part4/javadoc)
 
 ## **Meeting Record:**
 ---
@@ -35,4 +42,5 @@ Team Members:
 * #### [Meeting 2023-03-07](https://github.com/CMPUT301W23T37/sufferQR/wiki/meeting_2023_03_07)
 * #### [Meeting 2023-03-14](https://github.com/CMPUT301W23T37/sufferQR/wiki/meeting_2023_03_14)
 * #### [Meeting 2023-03-21](https://github.com/CMPUT301W23T37/sufferQR/wiki/meeting_2023_03_21)
+* #### [Meeting 2023-03-28](https://github.com/CMPUT301W23T37/sufferQR/wiki/meeting_2023_03_28)
 

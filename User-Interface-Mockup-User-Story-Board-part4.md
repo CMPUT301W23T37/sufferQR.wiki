@@ -1,2 +1,2 @@
-![](https://github.com/CMPUT301W23T37/sufferQR/blob/4b1d9f874b4c13955612b9c99ac3deaa64e73b38/doc/part4/UI_part4.png)
-* ## [User Story Board(pdf)]
+![](https://github.com/CMPUT301W23T37/sufferQR/blob/f80be3b336409e15b285a55b99c1f45ba4f7d042/doc/part4/UI_Part4.png)
+* ## [User Story Board(pdf)](https://github.com/CMPUT301W23T37/sufferQR/blob/f80be3b336409e15b285a55b99c1f45ba4f7d042/doc/part4/StoryBoard_Part4.pdf)

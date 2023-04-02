@@ -40,7 +40,7 @@
 >> * Finished all functionalities 
 >> * Bug fixing
 
-## **Marco Mai Li (markmak233)**
+## **Marco Mai (markmak233)**
 1. Sprint Planning:
 > * Mar 14 - 28:
 >> * work on adding a existing QRcode view

@@ -27,7 +27,7 @@ Team Members:
 * #### [JavaDoc(Code Documentation)](https://github.com/CMPUT301W23T37/sufferQR/tree/main/doc/part3/javadoc)
 
 ## **Project Part 4:**
-* #### [Addressing Feedback](https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Story-Specification-part-4)
+* #### [Addressing Feedback](https://github.com/CMPUT301W23T37/sufferQR/wiki/address-feedback-part-4)
 * #### [Object-Oriented Design](https://github.com/CMPUT301W23T37/sufferQR/wiki/crc-card-part-4)
 * #### [Product Backlog](https://github.com/orgs/CMPUT301W23T37/projects/1)
 * #### [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Interface-Mockup-User-Story-Board-part4)

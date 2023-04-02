@@ -56,4 +56,21 @@
 >> * find out other bug and fixes docuemt
 >> * wrote the flow for the demo
 
+## **Hanjun Wu (meishahuide)**
+1. Sprint Planning:
+> * Mar 14 - 28:
+>> * Work on the backend of the leader board
+> * Mar 29 - Apr 3:
+>> * work on estimate the rank of user
+>> * Refine UI and bug fixing
+>> * Add Javadoc and test on leader board
+
+2. Work Review:
+> * Mar 14 - 28:
+>> * Finished the functionalities of leader board
+> * Mar 29 - Apr 3:
+>> * Refined UI and bug fixing of other activity
+>> * Finished the functionalities of estimate the rank of user
+>> * Add Javadoc and test on leader board
+
 

@@ -40,5 +40,20 @@
 >> * Finished all functionalities 
 >> * Bug fixing
 
+## **Marco Mai Li (markmak233)**
+1. Sprint Planning:
+> * Mar 14 - 28:
+>> * work on adding a existing QRcode view
+>> * Writing testCase for the existing QRcode view
+> * Mar 29 - Apr 3:
+>> prepare for document
+>> prepare for final demo
+
+2. Work Review:
+> * Mar 14 - 28:
+>> * task done merged to the main
+> * Mar 29 - Apr 3:
+>> * find out other bug and fixes docuemt
+>> * wrote the flow for the demo
 
 

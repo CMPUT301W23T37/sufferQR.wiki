@@ -30,8 +30,8 @@
 
 2. Work Review:
 > * Mar 14 - 28:
->> * Finished other user profile 
->> * Finished search player
+>> * Finished other user profile -> [US 01.07.01: Have the ability to view other's profile](https://github.com/CMPUT301W23T37/sufferQR/issues/28)
+>> * Finished search player -> [US 05.01.01: Search Player](https://github.com/CMPUT301W23T37/sufferQR/issues/37)
 >> * Changed user database
 >> * Adding player privacy setting
 > * Mar 29 - Apr 3:

@@ -73,4 +73,20 @@
 >> * Finished the functionalities of estimate the rank of user
 >> * Add Javadoc and test on leader board
 
+## **Nuuradin Korane (NKprogram)**
+1. Sprint Planning:
+> * Mar 14 - 28:
+>> * worked on Quickviewsameqr
+> * Mar 29 - Apr 3:
+>> * worked to change the appearance of Quickviewsameqr
+>> * worked on bugs related to visual representation
+>> * worked on testcases for classes made
+
+2. Work Review:
+> * Mar 14 - 28:
+>> * finished the implementation of Quickviewsameqr
+> * Mar 29 - Apr 3:
+>> * finished changing the appearance of Quickviewsameqr
+>> * Fixed bugs related to visual representation
+>> * finished testcases for classes made
 

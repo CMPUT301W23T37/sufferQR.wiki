@@ -88,3 +88,21 @@
 >> * Fixed bugs related to visual representation
 >> * finished testcases for classes made
 
+## **Chen Yang (Gilbertcy)**
+1. Sprint Planning:
+> * Mar 14 - 28:
+>> * worked on the UI design of the leaderboard
+>> * worked on the Cluster items on the map
+> * Mar 29 - Apr 3:
+>> * Worked on map search on the location provide
+>> * Adjusted UI of leaderboard
+>> * Write some test
+
+2. Work Review:
+> * Mar 14 - 28:
+>> * Basic UI of the leaderboard done
+>> * Cluster items added, user can see multiple markers in the same location.
+> * Mar 29 - Apr 3:
+>> * Search on the map is not stable on other devices, API was changed by another teammate to make it stable.
+>> * finished the UI of the leaderboard
+>> * Added a test case for leaderboard

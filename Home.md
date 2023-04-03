@@ -32,7 +32,7 @@ Team Members:
 * #### [Product Backlog](https://github.com/orgs/CMPUT301W23T37/projects/1)
 * #### [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T37/sufferQR/wiki/User-Interface-Mockup-User-Story-Board-part4)
 * #### [Sprint Planning and Reviews](https://github.com/CMPUT301W23T37/sufferQR/wiki/sprint-planning-review-part-4)
-* #### [JavaDoc(Code Documentation)](https://github.com/CMPUT301W23T37/sufferQR/tree/main/doc/part4/javadoc)
+* #### [JavaDoc(Code Documentation)](https://github.com/CMPUT301W23T37/sufferQR/tree/main/doc/part4/javaDoc)
 
 ## **Meeting Record:**
 ---

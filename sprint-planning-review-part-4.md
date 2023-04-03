@@ -78,7 +78,6 @@
 > * Mar 14 - 28:
 >> * Worked on the QR code same view functionality
 > * Mar 29 - Apr 3:
->> * Worked to change the appearance of the QR code same view functionality
 >> * Worked on bugs related to visual representation
 >> * Worked on testcases for classes made
 
@@ -86,7 +85,6 @@
 > * Mar 14 - 28:
 >> * Finished the implementation of a QR code same view functionality
 > * Mar 29 - Apr 3:
->> * Finished changing the appearance of the QR code same view functionality
 >> * Fixed bugs related to visual representation
 >> * finished testcases for classes made
 
